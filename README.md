@@ -36,7 +36,7 @@ Currently exploring **Deep Learning, Computer Vision, RAG systems and DSA**.
 - 👁️ Computer Vision Systems
 - 🤖 AI-powered Web Applications
 - 📚 DSA & Problem Solving
-- ☁️ Deployment & Cloud
+- 🔗 AI Agents
 
 ---
 
@@ -47,7 +47,7 @@ Python • C++ • JavaScript • HTML • CSS
 
 **AI / ML**  
 Machine Learning • Deep Learning • Computer Vision • RAG 
-OpenCV • PyTorch • TensorFlow • Scikit-learn • LangChain
+OpenCV • PyTorch • TensorFlow • Scikit-learn • LangChain • LangGraph
 
 **Web Development**  
 Flask • FastAPI 
@@ -80,13 +80,13 @@ An AI-powered document intelligence system that processes documents and enables 
 
 ---
 
-### 🔎 Research Radar AI
+### 🏭 AI-Powered Production Monitoring
 
-**AI-powered Research Intelligence Platform**
+**AI-powered Industrial Production Monitoring System**
 
-An AI-powered platform for exploring, retrieving and analyzing research information.
+An intelligent monitoring system that analyzes production data, detects anomalies, identifies potential operational issues, and helps improve manufacturing efficiency using machine learning.
 
-**Tech:** `Next.js` `React` `LLMs` `RAG` `AI Search`
+**Tech:** `Python` `Machine Learning` `Scikit-learn` `Pandas` `NumPy` `Data Analytics`
 
 ---
 
@@ -96,6 +96,7 @@ An AI-powered platform for exploring, retrieving and analyzing research informat
 |---|---|
 | 🤖 AI/ML | Machine Learning, Deep Learning |
 | 🧠 GenAI | LLMs, RAG, Embeddings, LangChain |
+| 🔗 Agentic AI | AI Agents, LangGraph, Tool Calling, Multi-Agent Systems |
 | 👁️ Computer Vision | OpenCV, YOLO, Image Processing |
 | 🔎 Information Retrieval | Vector Search, ChromaDB, FAISS |
 | 🌐 Full Stack | React, Flask, FastAPI, Node.js |
