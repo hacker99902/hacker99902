@@ -21,6 +21,7 @@ I'm a **B.E. AI/ML student** interested in building practical intelligent system
 - 🤖 Machine Learning
 - 🔎 Retrieval-Augmented Generation
 - 👁️ Computer Vision
+- 🔗 Agentic AI
 - 🌐 Full-Stack AI Applications
 - 🗄️ Databases & Vector Search
 
